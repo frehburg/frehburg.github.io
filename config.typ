@@ -27,7 +27,7 @@
   role: "MSc in Logic · ILLC, UvA",              // small line next to the name in the header
   affiliation: "ILLC, University of Amsterdam",  // footer
   description: "Personal website of Filip Rehburg, MSc Logic student at the ILLC, University of Amsterdam: neuro-symbolic AI, reasoning and knowledge representation.",
-  blog-label: "Notes",                           // what the blog section is called in the menu
+  blog-label: "Blog",                           // what the blog section is called in the menu
 
   // Portrait: put your file in assets/ and change the name here.
   photo: "assets/me2.jpg",
