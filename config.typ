@@ -76,7 +76,7 @@
 
   // Show the "Theme" and "Pins" buttons in the header (handy while you work on
   // the site; set to false when you do not want visitors to see them).
-  owner-tools: true,
+  owner-tools: false,
 
   // CV page: newest entries first?
   cv-newest-first: true,
