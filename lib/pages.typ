@@ -236,7 +236,9 @@
 #let cv-page(base) = {
   let order(items) = items.sorted(key: e => if site.cv-newest-first { -sort-key(e) } else { sort-key(e) })
   [
-    #page-head("cap", "Curriculum vitae", site.name, [#site.affiliation. Typeset in Typst with the #raw("acadennial-cv") template.],
+    #page-head("cap", "Curriculum vitae", site.name, [#site.affiliation. 
+    // Typeset in Typst with the #raw("acadennial-cv") template.
+    ],
       aside: [
         #h("button", class: "btn", type: "button", data-print: "")[#icon("print")Print CV]
         #h("a", class: "btn btn-dark", href: base + "assets/cv.pdf", download: "")[#icon("download")Download PDF]
