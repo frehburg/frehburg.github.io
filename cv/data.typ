@@ -28,6 +28,19 @@
 
 #let experience = (
   (
+
+    start: "2026-11", end: "2026-12",
+
+    title: "Teaching Assistant BSc AI",
+
+    org: "Universiteit van Amsterdam",
+    place: "Amsterdam, NL",
+
+    body: [
+      Teaching two weekly tutorials over the span of 8 weeks, grading homework assignments, a midterm exam and a final project in the course #link("https://coursecatalogue.uva.nl/en/courses/2026/1/57338")[Neuro-Symbolic Learning (UvA Course Catalogue)].
+    ],
+  ),
+  (
     start: "2023-12", end: "2024-12",
     title: "Research Assistant Computer Science",
     org: "Vrije Universiteit Amsterdam", place: "Amsterdam, NL",
