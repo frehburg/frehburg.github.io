@@ -6,7 +6,7 @@
 
 #let education = (
   (
-    title: "MSc in Logic",
+    title: "MSc Logic",
     org: "Institute of Logic, Language and Computation, UvA",
     place: "Amsterdam, NL",
     start: "2025-09", end: "present",
