@@ -195,7 +195,7 @@
           #h("div", class: "lead")[#site.intro]
           #h("div", class: "body2")[#site.intro2]
           #h("hr")
-          #h("p", class: "mini")[Core research domains]
+          #h("p", class: "mini")[Core research interests]
           #tag-list(site.interests, cls: "tags box")
         ]
         #h("div", class: "stats")[#for s in site.stats { stat(s) }]
