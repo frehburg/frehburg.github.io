@@ -43,20 +43,20 @@
   ),
 
   // Introduction (top right card)
-  eyebrow: "MSc student in Logic & computational intelligence",
-  headline: [Exploring the intersection of _Neuro-Symbolic AI_, Reasoning, and Logic.],
-  intro: [I am currently pursuing my Master of Science in Logic at the Institute for Logic, Language and Computation (ILLC) at the University of Amsterdam. My research investigates how formal logical foundations, such as Datalog, modal logic, and rule-level forgetting, can be synthesized with deep representation models and Graph Neural Networks (GNNs) for robust, interpretable machine reasoning.],
-  intro2: [Alongside formal neuro-symbolic research, I have worked extensively with the Berlin Institute of Health at Charité on standardized rare disease informatics, bridging phenotypic data registries to Global Alliance for Genomics and Health (GA4GH) Phenopackets and HL7 FHIR ontologies.],
+  eyebrow: "MSc student in Logic & Computation",
+  headline: [Reasoning on real-world data with _Neuro-Symbolic AI_.],
+  intro: [I am currently pursuing my Master of Science in Logic at the Institute for #link("https://www.illc.uva.nl/")[Logic, Language and Computation (ILLC)] at the University of Amsterdam. My research investigates the learning of robust logical rules and representations from noisy, incomplete data such as Knowledge-Graphs using Neuro-Symbolic Methods. I am combining my background in machine learning with my newfound interest in logic to create explainable AI based on strong philosophical principles.],
+  intro2: [Alongside formal neuro-symbolic research, I have worked at the #link("https://www.bihealth.org/en/research/research-groups/ehealth-and-interoperability/digital-medicine-and-interoperability/team/alumni")[Berlin Institute of Health at Charité] on standardized rare disease interoperability, to facilitate federated machine learning models for diagnostics-assistance. Combining datasets across hospitals in a secure and standardized manner is crucial to make rare disease diagnostics statistically feasible and effective.],
 
   // Research interests (also used in the PDF CV)
-  interests: ("Reasoning", "Neuro-Symbolic AI", "Deep Learning", "Graph Neural Networks", "Knowledge Representation", "Modal Logic"),
+  interests: ("Reasoning", "Neuro-Symbolic AI", "XAI", "Cognitive Science", "Knowledge Representation", "Philosophy of AI"),
 
   // Four small tiles under the introduction. `value: auto` counts your publication files.
   stats: (
-    (value: "MSc", label: "Logic, ILLC Amsterdam", hot: true),
+    (value: "MSc Logic", label: "ILLC, University of Amsterdam", hot: true),
     (value: auto, label: "Papers & posters", hot: false),
-    (value: "BSc (Hons)", label: "Data Sci & AI, Maastricht", hot: false),
-    (value: "Typst", label: "Typeset CV & this site", hot: true),
+    (value: "BSc", label: "Data Sci & AI, Maastricht (Hons)", hot: true),
+    (value: "Research Fellow", label: "Berlin Institute of Health, Charité, Berlin", hot: true),
   ),
 
   // Links shown on the front page. icon: mail | orcid | code | ext | cap | link
