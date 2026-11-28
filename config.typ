@@ -30,11 +30,11 @@
   blog-label: "Notes",                           // what the blog section is called in the menu
 
   // Portrait: put your file in assets/ and change the name here.
-  photo: "assets/me.jpg",
+  photo: "assets/me2.jpg",
   photo-alt: "Portrait of Filip Rehburg",
 
   // What I am doing right now (chip on the photo + facts list under it)
-  badge: (label: "Active MSc · ILLC UvA", range: "2025–Present"),
+  badge: (label: "Active MSc · ILLC UvA", range: "2025-Present"),
   facts: (
     ("Institute", "ILLC, UvA"),
     ("Track", "Computation"),
