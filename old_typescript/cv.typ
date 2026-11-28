@@ -79,6 +79,7 @@ Reasoning, Neuro-Symbolic AI, Deep Learning, Graph Neural Networks, Knowledge Re
 #meta-entry-item-list(
   c2-text-args: (weight: "regular"),
   c1-len: 8em,
+  (c1: [UvA: #link("https://coursecatalogue.uva.nl/en/courses/2026/1/59192")[5204KNRR6Y]], c2: [Knowledge Representation and Reasoning], c3: [10/10]),
   (c1: [UvA: #link("https://coursecatalogue.uva.nl/en/courses/2026/1/59202")[5204IEIA6Y]], c2: [Interpretability & Explainability in AI], c3: [9/10]),
   (c1: [UvA: #link("https://coursecatalogue.uva.nl/en/courses/2026/1/58850")[5314COCO6Y]], c2: [Computational Complexity], c3: [9/10]),
   (c1: [UvA: #link("https://coursecatalogue.uva.nl/en/courses/2026/1/60563")[5314LDEC6Y]], c2: [Logic, Data Examples, and Computational Learning Theory], c3: [8.5/10]),
@@ -89,7 +90,13 @@ Reasoning, Neuro-Symbolic AI, Deep Learning, Graph Neural Networks, Knowledge Re
 #meta-entry-item-list(
   c1-len: 7em,
   (
-    c1: "12/2023 - 12/2024",
+    c1: "11/2026 - 12/2026",
+    c2: "Teaching Assistant BSc AI",
+    c3: "Universiteit van Amsterdam, Amsterdam, NL",
+    body: [Teaching two weekly tutorials over the span of 8 weeks, grading homework assignments, a midterm exam and a final project in the course #link("https://coursecatalogue.uva.nl/en/courses/2026/1/57338")[Neuro-Symbolic Learning (UvA Course Catalogue)].],
+  ),
+  (
+    c1: "05/2026 - 09/2026",
     c2: "Research Assistant Computer Science",
     c3: "Vrije Universiteit Amsterdam, Amsterdam, NL",
     body: [Developing a theoretically grounded approach to implementing rule-level forgetting in Neuro-Symbolic Graph Neural Networks trained to learn a set of representative rules from a Datalog dataset.],
@@ -101,7 +108,7 @@ Reasoning, Neuro-Symbolic AI, Deep Learning, Graph Neural Networks, Knowledge Re
     body: [Training classification models to assist diagnosing rare diseases in automated clinical applications using data with strong class imbalance. Codeveloped a framework for storing and exchanging rare disease data to facilitate cross-location analysis. Contributed to the phenopackets and gpsea projects. Authored one and contributed to five publications.],
   ),
   (
-    c1: "8/2023",
+    c1: "08/2023 - 12/2023",
     c2: "Research Intern Medical Data Science",
     c3: "Berlin Institute of Health at Charité, Berlin, DE",
     body: [],
