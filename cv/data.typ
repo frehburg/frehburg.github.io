@@ -74,6 +74,7 @@
 
 // pdf: false → shown on the website but left out of the PDF.
 #let courses = (
+  (inst: "UvA", code: "5204KNRR6Y", url: "https://coursecatalogue.uva.nl/en/courses/2026/1/59192", title: "Knowledge Representation and Reasoning", grade: "10/10"),
   (inst: "UvA", code: "5204IEIA6Y", url: "https://coursecatalogue.uva.nl/en/courses/2026/1/59202", title: "Interpretability & Explainability in AI", grade: "9/10"),
   (inst: "UvA", code: "5314COCO6Y", url: "https://coursecatalogue.uva.nl/en/courses/2026/1/58850", title: "Computational Complexity", grade: "9/10"),
   (inst: "UvA", code: "5314LDEC6Y", url: "https://coursecatalogue.uva.nl/en/courses/2026/1/60563", title: "Logic, Data Examples, and Computational Learning Theory", grade: "8.5/10"),
