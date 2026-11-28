@@ -35,7 +35,7 @@
       Amsterdam, NL
     ],
     secondary-info: [
-      #link("mailto:filip.rehburg@student.uva.nl")[filip.rehburg@student.uva.nl] \
+      #link("mailto:filip.rehburg@student.uva.nl")[filip.rehburg\@student.uva.nl] \
       #link("https://orcid.org/0009-0007-0457-5724")[orcid.org/0009-0007-0457-5724] \
       #link("https://www.linkedin.com/in/filip-rehburg/")[#linkedin-icon()] #link("https://scholar.google.com/citations?user=XRQmI9QAAAAJ&hl=en&oi=sra")[#google-scholar-icon()] #link("https://github.com/frehburg")[#github-icon()]
     ],
