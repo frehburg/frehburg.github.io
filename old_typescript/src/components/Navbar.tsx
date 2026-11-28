@@ -28,7 +28,7 @@ export const Navbar: React.FC<NavbarProps> = ({
     { id: 'cv', label: 'CV' },
     { id: 'publications', label: 'Publications' },
     { id: 'projects', label: 'Projects' },
-    { id: 'notes', label: 'Notes' },
+    { id: 'notes', label: 'Blog' },
   ];
 
   const handleSelectTab = (tabId: string) => {
