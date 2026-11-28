@@ -24,7 +24,7 @@
 // ── 2. ABOUT YOU (front page) ───────────────────────────────────────
 #let site = (
   name: "Filip Rehburg",
-  role: "MSc in Logic · ILLC, UvA",              // small line next to the name in the header
+  role: "MSc Logic · ILLC, UvA",              // small line next to the name in the header
   affiliation: "ILLC, University of Amsterdam",  // footer
   description: "Personal website of Filip Rehburg, MSc Logic student at the ILLC, University of Amsterdam: neuro-symbolic AI, reasoning and knowledge representation.",
   blog-label: "Blog",                           // what the blog section is called in the menu
@@ -55,8 +55,8 @@
   stats: (
     (value: "MSc Logic", label: "ILLC, University of Amsterdam", hot: true),
     (value: auto, label: "Papers & posters", hot: false),
-    (value: "BSc", label: "Data Sci & AI, Maastricht (Hons)", hot: true),
     (value: "Research Fellow", label: "Berlin Institute of Health, Charité, Berlin", hot: true),
+    (value: "BSc DS&AI", label: "(Hons)\nMaastricht University", hot: true),
   ),
 
   // Links shown on the front page. icon: mail | orcid | code | ext | cap | link
