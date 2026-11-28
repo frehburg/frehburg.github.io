@@ -1,0 +1,3 @@
+- fix cv fit on 2 pages
+- add illc link to my profile
+- 

@@ -62,7 +62,7 @@
   // Links shown on the front page. icon: mail | orcid | code | ext | cap | link
   // `short` (optional) is the label used in the footer.
   links: (
-    (icon: "mail", label: "filip[dot]rehburg[at]student[dot]uva[dot]nl", href: "mailto:filip.rehburg@student.uva.nl"),
+    (icon: "mail", label: "filip.rehburg[at]student.uva.nl", href: "mailto:filip.rehburg[at]student.uva.nl"),
     (icon: "orcid", label: "0009-0007-0457-5724", href: "https://orcid.org/0009-0007-0457-5724", short: "ORCID"),
     (icon: "code", label: "GitHub (frehburg)", href: "https://github.com/frehburg", short: "GitHub"),
     (icon: "ext", label: "LinkedIn", href: "https://www.linkedin.com/in/filip-rehburg/", short: "LinkedIn"),
