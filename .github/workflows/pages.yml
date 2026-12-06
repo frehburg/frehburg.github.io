@@ -30,6 +30,8 @@ jobs:
           typst --version
       - name: Build the site
         run: python3 build.py
+      - name: Copy Google verification file
+        run: cp google088b3b3ce9fd8121.html _site/
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
