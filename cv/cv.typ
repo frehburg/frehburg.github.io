@@ -76,7 +76,7 @@ secondary-info: [
   item-spacing: 0.8em,
   ..awards.map(a => (c1: a.label, c2: a.text)),
 )
-#pagebreak()
+// #pagebreak()
 == Research and Publications
 #pubs-reset()
 === Journal
