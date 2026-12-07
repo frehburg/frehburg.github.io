@@ -180,7 +180,10 @@
         #h("div", class: "portrait")[
           #h("img", src: base + site.photo, alt: site.photo-alt, width: "331", height: "288")
           #h("div", class: "badge-live")[
-            #h("span", class: "bl-l")[#h("i", class: "dot pulse")#site.badge.label]
+            #h("span", class: "bl-l")[
+              // #h("i", class: "dot pulse")
+              #site.badge.label
+            ]
             #h("span", class: "bl-r")[#site.badge.range]
           ]
         ]

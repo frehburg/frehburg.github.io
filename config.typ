@@ -36,8 +36,8 @@
   // What I am doing right now (chip on the photo + facts list under it)
   badge: (label: "Active MSc · ILLC UvA", range: "2025-Present"),
   facts: (
-    ("Institute", "ILLC, UvA"),
     ("Track", "Computation"),
+    ("Institute", "ILLC, UvA"),
     ("Committees", "Member of the Diversity Committee"),
     ("Prior", "BSc (Hons) DSAI, Maastricht"),
   ),
@@ -68,7 +68,7 @@
     (icon: "ext", label: "LinkedIn", href: "https://www.linkedin.com/in/filip-rehburg/", short: "LinkedIn"),
     (icon: "cap", label: "Google Scholar", href: "https://scholar.google.com/citations?user=XRQmI9QAAAAJ&hl=en&oi=sra", short: "Google Scholar"),
     // TODO: replace with the address of your personal profile page on the UvA / ILLC site.
-    (icon: "ext", label: "UvA ILLC profile", href: "https://www.illc.uva.nl/", short: "UvA ILLC"),
+    (icon: "ext", label: "UvA ILLC profile", href: "https://www.illc.uva.nl/People/person/5840/Filip-Rehburg", short: "UvA ILLC"),
   ),
 
   // Names that are shown in bold in author lists.
